@@ -1,0 +1,12 @@
+{
+  "name": "message-queue-demo",
+  "version": "1.0.0",
+  "description": "A simple demonstration of how a Message Queue works",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "keywords": ["queue", "producer", "worker", "message-queue"],
+  "author": "",
+  "license": "ISC"
+}
